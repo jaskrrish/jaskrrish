@@ -1,6 +1,6 @@
 ![Blue Modern Banner](https://github.com/jaskrrish/jaskrrish/assets/144443132/ae79c6b2-16f7-4e21-bca2-f8f3987498d0)
 
-<h3 align="center">A passionate Full-Stack developer and aspiring Blockchain Developer developer.</h3>
+<h3 align="center">Just a Dev.</h3>
 
 # 💫 About Me:
 
