@@ -3,11 +3,8 @@
 <h3 align="center">Just a Dev.</h3>
 
 # 💫 About Me:
-
-- 🌱 I’m currently learning **DevOps, Web3**
-- 💬 Ask me about **Full-Stack Development**
-- 👨‍💻 Visit my Portfolio website at: [jaskrrish.me](https://www.jaskrrish.me)
-- 📫 How to reach me [Mail](jashehz@gmail.com)
+- Portfolio website: [jaskrrish.me](https://www.jaskrrish.me)
+- How to reach me [Mail](itsjaskrrish@gmail.com)
 
 ## 🌐 Socials:
 
